@@ -1,6 +1,6 @@
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 05/12/2026
+### DATE: 09/12/2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -40,8 +40,8 @@
 
 
 
-### Name: Kabira A
-### Register Number: 212224040146
+### Name: GOKUL RAJ B
+### Register Number: 26018129
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
